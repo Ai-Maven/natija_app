@@ -10,6 +10,13 @@ $router->add('login', 'AuthController', 'login');
 $router->add('authenticate', 'AuthController', 'authenticate');
 $router->add('logout', 'AuthController', 'logout');
 
-// Test routes
-$router->add('test/database', 'TestController', 'database');
-$router->add('test/session', 'TestController', 'session');
+// Dashboard routes
+$router->add('dashboard', 'DashboardController', 'index');
+
+$router->add('reset-password', 'TestController', 'resetPassword');
+
+// Development-only routes
+if (defined('DEVELOPMENT_MODE') && DEVELOPMENT_MODE === true) {
+    $router->add('test/database', 'TestController', 'database');
+    $router->add('test/session', 'TestController', 'session');
+}

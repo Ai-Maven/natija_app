@@ -1,11 +1,14 @@
 <?php
 // config/constants.php
 
-// Database Configuration - UPDATE THESE!
+// Development Settings
+define('DEVELOPMENT_MODE', true); // Set to false in production
+
+// Database Configuration - UPDATE THESE FOR XAMPP!
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'natija_database');
-define('DB_USER', 'root');        // Your MySQL username
-define('DB_PASS', '');            // Your MySQL password (empty for XAMPP)
+define('DB_USER', 'root');        // Default XAMPP username
+define('DB_PASS', '');            // Default XAMPP password (empty)
 define('DB_CHARSET', 'utf8mb4');
 
 // Application Configuration
